@@ -11,7 +11,7 @@ Go inside SBT:
 
 Open repo in staging:
 
-> sonatypeOpen "co.pragmati" "swagger-ui-akka-http-stg"),
+> sonatypeOpen "co.pragmati" "swagger-ui-akka-http-stg"
 
 Publish a GPG-signed artifact to Sonatype:
 
