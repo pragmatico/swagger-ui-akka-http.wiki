@@ -5,6 +5,12 @@ Publish artifact in sonatype central maven repository:
 ---
 ## Release instructions
 
+### Option 1 - using sonatype release plugin configured in project
+
+> sbt release
+
+### Option 2 - manual release
+
 Go inside SBT:
 
 > sbt
