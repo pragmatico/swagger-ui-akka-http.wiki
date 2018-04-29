@@ -1,16 +1,24 @@
 Publish artifact in sonatype central maven repository:
 
-> https://github.com/xerial/sbt-sonatype
+> https://www.scala-sbt.org/release/docs/Using-Sonatype.html
 
 ---
 
+Go inside SBT:
+
+> sbt
+
+Open repo in staging:
+
+> sonatypeOpen "co.pragmati" "swagger-ui-akka-http-stg"),
+
 Publish a GPG-signed artifact to Sonatype:
 
-> sbt publishSigned
+> publishSigned
 
 Do close and promote at once:
 
-> sbt sonatypeRelease
+> sonatypeRelease
 
 Artifact available in Maven Central repository: 
 
