@@ -3,6 +3,7 @@ Publish artifact in sonatype central maven repository:
 > https://www.scala-sbt.org/release/docs/Using-Sonatype.html
 
 ---
+## Release instructions
 
 Go inside SBT:
 
@@ -22,4 +23,4 @@ Do close and promote at once:
 
 Artifact available in Maven Central repository: 
 
-> https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22swagger-ui-akka-http_2.11%22
+> https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22co.pragmati%22%20AND%20a%3A%22swagger-ui-akka-http_2.12%22
